@@ -1,0 +1,13 @@
+/build*/
+/out/
+__pycache__/
+*.pyc
+*.log
+*.exe
+*.dll
+*.pdb
+*.addon64
+*.rgba
+*.ini
+.vs/
+.vscode/
